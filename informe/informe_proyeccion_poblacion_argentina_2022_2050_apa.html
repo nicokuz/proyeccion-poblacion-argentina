@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+        <html>
+        <head>
+            <meta charset="UTF-8">
+            <title>Proyecci&oacute;n agregada de poblaci&oacute;n argentina&comma; 2022-2050</title>
+            <style>
+/* From extension vscode.github */
+/*---------------------------------------------------------------------------------------------
+ *  Copyright (c) Microsoft Corporation. All rights reserved.
+ *  Licensed under the MIT License. See License.txt in the project root for license information.
+ *--------------------------------------------------------------------------------------------*/
+
+.vscode-dark img[src$=\#gh-light-mode-only],
+.vscode-light img[src$=\#gh-dark-mode-only],
+.vscode-high-contrast:not(.vscode-high-contrast-light) img[src$=\#gh-light-mode-only],
+.vscode-high-contrast-light img[src$=\#gh-dark-mode-only] {
+	display: none;
+}
+
+</style>
+            
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/markdown.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/Microsoft/vscode/extensions/markdown-language-features/media/highlight.css">
+<style>
+            body {
+                font-family: -apple-system, BlinkMacSystemFont, 'Segoe WPC', 'Segoe UI', system-ui, 'Ubuntu', 'Droid Sans', sans-serif;
+                font-size: 14px;
+                line-height: 1.6;
+            }
+        </style>
+        <style>
+.task-list-item {
+    list-style-type: none;
+}
+
+.task-list-item-checkbox {
+    margin-left: -20px;
+    vertical-align: middle;
+    pointer-events: none;
+}
+</style>
+<style>
+:root {
+  --color-note: #0969da;
+  --color-tip: #1a7f37;
+  --color-warning: #9a6700;
+  --color-severe: #bc4c00;
+  --color-caution: #d1242f;
+  --color-important: #8250df;
+}
+
+</style>
+<style>
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-note: #2f81f7;
+    --color-tip: #3fb950;
+    --color-warning: #d29922;
+    --color-severe: #db6d28;
+    --color-caution: #f85149;
+    --color-important: #a371f7;
+  }
+}
+
+</style>
+<style>
+.markdown-alert {
+  padding: 0.5rem 1rem;
+  margin-bottom: 16px;
+  color: inherit;
+  border-left: .25em solid #888;
+}
+
+.markdown-alert>:first-child {
+  margin-top: 0
+}
+
+.markdown-alert>:last-child {
+  margin-bottom: 0
+}
+
+.markdown-alert .markdown-alert-title {
+  display: flex;
+  font-weight: 500;
+  align-items: center;
+  line-height: 1
+}
+
+.markdown-alert .markdown-alert-title .octicon {
+  margin-right: 0.5rem;
+  display: inline-block;
+  overflow: visible !important;
+  vertical-align: text-bottom;
+  fill: currentColor;
+}
+
+.markdown-alert.markdown-alert-note {
+  border-left-color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-note .markdown-alert-title {
+  color: var(--color-note);
+}
+
+.markdown-alert.markdown-alert-important {
+  border-left-color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-important .markdown-alert-title {
+  color: var(--color-important);
+}
+
+.markdown-alert.markdown-alert-warning {
+  border-left-color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-warning .markdown-alert-title {
+  color: var(--color-warning);
+}
+
+.markdown-alert.markdown-alert-tip {
+  border-left-color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-tip .markdown-alert-title {
+  color: var(--color-tip);
+}
+
+.markdown-alert.markdown-alert-caution {
+  border-left-color: var(--color-caution);
+}
+
+.markdown-alert.markdown-alert-caution .markdown-alert-title {
+  color: var(--color-caution);
+}
+
+</style>
+        
+        </head>
+        <body class="vscode-body vscode-light">
+            <span id="markdown-mermaid" aria-hidden="true" data-config="{&quot;darkModeTheme&quot;:&quot;vscode&quot;,&quot;lightModeTheme&quot;:&quot;vscode&quot;,&quot;maxTextSize&quot;:50000,&quot;clickDrag&quot;:&quot;alt&quot;,&quot;showControls&quot;:&quot;onHoverOrFocus&quot;,&quot;resizable&quot;:true,&quot;maxHeight&quot;:&quot;&quot;}"></span>
+				<h1 id="proyección-agregada-de-población-argentina-2022-2050">Proyección agregada de población argentina, 2022-2050</h1>
+<p>Autor: Equipo de investigación demográfica<br>
+Afiliación institucional: No especificada<br>
+Fecha: 2026-07-03</p>
+<h2 id="resumen">Resumen</h2>
+<p>El presente informe desarrolla una proyección agregada de la población de Argentina entre 2022 y 2050. Se utiliza como población base el Censo Nacional de Población, Hogares y Viviendas 2022 y se mantienen constantes la tasa bruta de natalidad y la tasa bruta de mortalidad correspondientes a 2010. El escenario incorpora una hipótesis parametrizable de migración neta anual, fijada aquí en 0 personas. Bajo estos supuestos, la población total proyectada alcanza 61.996.363 personas en 2050. El resultado debe interpretarse como un escenario demográfico mecánico y reproducible, no como una proyección oficial por cohortes.</p>
+<p>Palabras clave: proyección de población, natalidad, mortalidad, migración, Argentina</p>
+<h2 id="introducción">Introducción</h2>
+<p>Las proyecciones de población permiten evaluar trayectorias demográficas bajo supuestos explícitos sobre nacimientos, defunciones y migración neta. Este ejercicio utiliza un enfoque agregado para transparentar el efecto de tasas brutas constantes sobre una población base censal. La pregunta de investigación es: ¿cuál sería la población total de Argentina hasta 2050 si se mantuvieran constantes las tasas brutas de natalidad y mortalidad de 2010, partiendo de la población censal de 2022 y bajo una hipótesis explícita de migración neta?</p>
+<h2 id="método">Método</h2>
+<h3 id="diseño">Diseño</h3>
+<p>Se implementó una proyección demográfica agregada y determinística. El modelo no corresponde a una proyección cohort-component completa por edad y sexo, sino a un ejercicio de crecimiento natural con migración neta anual parametrizable.</p>
+<h3 id="datos">Datos</h3>
+<p>La población base corresponde al total nacional del Censo 2022: 45.892.285 habitantes. La tasa bruta de natalidad usada fue 18.7 nacidos vivos por cada 1.000 habitantes. La tasa bruta de mortalidad usada fue 7.9 defunciones por cada 1.000 habitantes. La migración neta anual del escenario fue 0 personas.</p>
+<h3 id="procedimiento-analítico">Procedimiento analítico</h3>
+<p>Para cada año proyectado se aplicaron las siguientes ecuaciones:</p>
+<pre><code class="language-text">nacimientos_t = población_inicial_t × tasa_natalidad_por_mil / 1.000
+
+defunciones_t = población_inicial_t × tasa_mortalidad_por_mil / 1.000
+
+crecimiento_natural_t = nacimientos_t - defunciones_t
+
+población_final_t = población_inicial_t + crecimiento_natural_t + migración_neta_t
+</code></pre>
+<p>La población final de cada año se utilizó como población inicial del año siguiente. El cálculo iterativo se realizó sin redondear valores intermedios; las tablas y figuras presentan personas redondeadas al entero más cercano.</p>
+<h2 id="resultados">Resultados</h2>
+<p>La población proyectada pasa de 45.892.285 habitantes en 2022 a 61.996.363 en 2050. Esto implica un aumento absoluto de 16.104.078 personas, equivalente a 35.1% respecto de la población base. En el último año proyectado se estiman 1.146.945 nacimientos y 484.538 defunciones, con un crecimiento natural de 662.407 personas.</p>
+<p><strong>Tabla 1</strong></p>
+<p><em>Proyección de población argentina en años seleccionados</em></p>
+<table>
+<thead>
+<tr>
+<th style="text-align:right">Año</th>
+<th style="text-align:right">Población inicial</th>
+<th style="text-align:right">Nacimientos</th>
+<th style="text-align:right">Defunciones</th>
+<th style="text-align:right">Migración neta</th>
+<th style="text-align:right">Población final</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:right">2023</td>
+<td style="text-align:right">45.892.285</td>
+<td style="text-align:right">858.186</td>
+<td style="text-align:right">362.549</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">46.387.922</td>
+</tr>
+<tr>
+<td style="text-align:right">2025</td>
+<td style="text-align:right">46.888.911</td>
+<td style="text-align:right">876.823</td>
+<td style="text-align:right">370.422</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">47.395.311</td>
+</tr>
+<tr>
+<td style="text-align:right">2030</td>
+<td style="text-align:right">49.476.198</td>
+<td style="text-align:right">925.205</td>
+<td style="text-align:right">390.862</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">50.010.540</td>
+</tr>
+<tr>
+<td style="text-align:right">2035</td>
+<td style="text-align:right">52.206.248</td>
+<td style="text-align:right">976.257</td>
+<td style="text-align:right">412.429</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">52.770.075</td>
+</tr>
+<tr>
+<td style="text-align:right">2040</td>
+<td style="text-align:right">55.086.940</td>
+<td style="text-align:right">1.030.126</td>
+<td style="text-align:right">435.187</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">55.681.879</td>
+</tr>
+<tr>
+<td style="text-align:right">2045</td>
+<td style="text-align:right">58.126.586</td>
+<td style="text-align:right">1.086.967</td>
+<td style="text-align:right">459.200</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">58.754.353</td>
+</tr>
+<tr>
+<td style="text-align:right">2050</td>
+<td style="text-align:right">61.333.956</td>
+<td style="text-align:right">1.146.945</td>
+<td style="text-align:right">484.538</td>
+<td style="text-align:right">0</td>
+<td style="text-align:right">61.996.363</td>
+</tr>
+</tbody>
+</table>
+<p>Nota. Los valores están redondeados al entero más cercano. El cálculo iterativo usa valores no redondeados.</p>
+<p><strong>Figura 1</strong><br>
+<em>Población total proyectada de Argentina.</em></p>
+<p><img src="figura_1_poblacion_total.svg" alt="Figura 1"></p>
+<p>Nota. El eje vertical está expresado en millones de personas y usa una escala focalizada para facilitar la comparación temporal.</p>
+<p><strong>Figura 2</strong><br>
+<em>Nacimientos y defunciones proyectadas.</em></p>
+<p><img src="figura_2_nacimientos_defunciones.svg" alt="Figura 2"></p>
+<p>Nota. El eje vertical está expresado en miles de personas por año; la distancia entre ambas curvas representa el crecimiento natural.</p>
+<p><strong>Figura 3</strong><br>
+<em>Cambio anual de población por componente.</em></p>
+<p><img src="figura_3_componentes.svg" alt="Figura 3"></p>
+<p>Nota. Las barras muestran los componentes del cambio anual y la línea muestra el cambio total; la migración neta corresponde al parámetro fijado por el usuario.</p>
+<h2 id="discusión">Discusión</h2>
+<p>El escenario reproduce una dinámica de crecimiento natural positivo derivada de la diferencia entre una tasa bruta de natalidad de 18.7 por mil y una tasa bruta de mortalidad de 7.9 por mil. Dado que ambas tasas permanecen constantes, el crecimiento absoluto anual aumenta a medida que crece la población expuesta.</p>
+<p>Este resultado no debe leerse como una predicción oficial. El uso de tasas brutas constantes ignora cambios previsibles en la estructura por edad, fecundidad, mortalidad y migración. En particular, una población envejecida tiende a modificar la tasa bruta de mortalidad aun si las condiciones de supervivencia por edad mejoran. Asimismo, la natalidad depende de la población femenina en edades reproductivas, dimensión que no se modela en este ejercicio agregado.</p>
+<h2 id="limitaciones">Limitaciones</h2>
+<ul>
+<li>No se proyectan cohortes por edad ni sexo.</li>
+<li>No se aplican tasas específicas de fecundidad por edad de la madre.</li>
+<li>No se aplican probabilidades de supervivencia por edad y sexo.</li>
+<li>La migración se modela como saldo neto anual constante, sin estructura demográfica.</li>
+<li>Las tasas de 2010 se mantienen constantes durante todo el horizonte, lo cual constituye un supuesto fuerte.</li>
+</ul>
+<h2 id="reproducibilidad">Reproducibilidad</h2>
+<p>El informe fue generado a partir de <code>proyeccion.py</code> y <code>generar_informe.py</code>. Los parámetros, fuentes y fórmulas se registran en el archivo de metadata asociado al escenario. Para reproducir el escenario base:</p>
+<pre><code class="language-bash">python proyeccion.py --hasta 2050 --migracion-neta-anual 0
+python generar_informe.py
+</code></pre>
+<h2 id="referencias">Referencias</h2>
+<p>Instituto Nacional de Estadística y Censos. (2023). <em>Censo Nacional de Población, Hogares y Viviendas 2022: Resultados definitivos</em>. INDEC. <a href="https://censo.gob.ar/index.php/datos_definitivos_total_pais/">https://censo.gob.ar/index.php/datos_definitivos_total_pais/</a></p>
+<p>Ministerio de Salud de la Nación, Dirección de Estadísticas e Información en Salud. (2011). <em>Estadísticas vitales: Información básica 2010</em> (Serie 5, No. 54). Ministerio de Salud de la Nación.</p>
+<p>Ministerio de Salud de la Nación, Dirección de Estadísticas e Información en Salud. (s. f.). <em>Serie histórica de defunciones ocurridas en Argentina por jurisdicción</em> [Conjunto de datos]. Portal de Datos Abiertos Salud. <a href="https://datos.salud.gob.ar/">https://datos.salud.gob.ar/</a></p>
+<p>Ministerio de Salud de la Nación, Dirección de Estadísticas e Información en Salud. (s. f.). <em>Tasa de natalidad 2000-2024</em> [Conjunto de datos]. Portal de Datos Abiertos Salud. <a href="https://datos.salud.gob.ar/">https://datos.salud.gob.ar/</a></p>
+
+            
+            
+        </body>
+        </html>
