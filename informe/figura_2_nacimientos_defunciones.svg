@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="Nacimientos y defunciones proyectadas">
+<rect width="100%" height="100%" fill="#ffffff" />
+<style><![CDATA[text { font-family: Arial, Helvetica, sans-serif; } .title { font-size: 30px; font-weight: 700; fill: #222222; } .subtitle { font-size: 18px; fill: #5f6368; } .axis { font-size: 15px; fill: #5f6368; } .note { font-size: 15px; fill: #5f6368; } .direct { font-size: 17px; font-weight: 700; }]]></style>
+<text x="86" y="48" class="title">Nacimientos y defunciones proyectadas</text>
+<text x="86" y="78" class="subtitle">Componentes naturales del crecimiento poblacional</text>
+<line x1="112" y1="610.0" x2="1080" y2="610.0" stroke="#e6e8eb" stroke-width="1" />
+<text x="98" y="615.0" text-anchor="end" class="axis">200</text>
+<line x1="112" y1="511.2" x2="1080" y2="511.2" stroke="#e6e8eb" stroke-width="1" />
+<text x="98" y="516.2" text-anchor="end" class="axis">400</text>
+<line x1="112" y1="412.4" x2="1080" y2="412.4" stroke="#e6e8eb" stroke-width="1" />
+<text x="98" y="417.4" text-anchor="end" class="axis">600</text>
+<line x1="112" y1="313.6" x2="1080" y2="313.6" stroke="#e6e8eb" stroke-width="1" />
+<text x="98" y="318.6" text-anchor="end" class="axis">800</text>
+<line x1="112" y1="214.8" x2="1080" y2="214.8" stroke="#e6e8eb" stroke-width="1" />
+<text x="98" y="219.8" text-anchor="end" class="axis">1.000</text>
+<line x1="112" y1="116.0" x2="1080" y2="116.0" stroke="#e6e8eb" stroke-width="1" />
+<text x="98" y="121.0" text-anchor="end" class="axis">1.200</text>
+<line x1="112" y1="610" x2="1080" y2="610" stroke="#b8c2cc" stroke-width="1.5" />
+<line x1="112" y1="116" x2="112" y2="610" stroke="#b8c2cc" stroke-width="1.5" />
+<line x1="112.0" y1="610" x2="112.0" y2="616" stroke="#b8c2cc" stroke-width="1" />
+<text x="112.0" y="638" text-anchor="middle" class="axis">2023</text>
+<line x1="183.7" y1="610" x2="183.7" y2="616" stroke="#b8c2cc" stroke-width="1" />
+<text x="183.7" y="638" text-anchor="middle" class="axis">2025</text>
+<line x1="363.0" y1="610" x2="363.0" y2="616" stroke="#b8c2cc" stroke-width="1" />
+<text x="363.0" y="638" text-anchor="middle" class="axis">2030</text>
+<line x1="542.2" y1="610" x2="542.2" y2="616" stroke="#b8c2cc" stroke-width="1" />
+<text x="542.2" y="638" text-anchor="middle" class="axis">2035</text>
+<line x1="721.5" y1="610" x2="721.5" y2="616" stroke="#b8c2cc" stroke-width="1" />
+<text x="721.5" y="638" text-anchor="middle" class="axis">2040</text>
+<line x1="900.7" y1="610" x2="900.7" y2="616" stroke="#b8c2cc" stroke-width="1" />
+<text x="900.7" y="638" text-anchor="middle" class="axis">2045</text>
+<line x1="1080.0" y1="610" x2="1080.0" y2="616" stroke="#b8c2cc" stroke-width="1" />
+<text x="1080.0" y="638" text-anchor="middle" class="axis">2050</text>
+<text x="596.0" y="690" text-anchor="middle" class="axis">Año</text>
+<text x="28" y="363.0" text-anchor="middle" class="axis" transform="rotate(-90 28 363.0)">Miles de personas por año</text>
+<text x="112" y="724" class="note">Eje Y expresado en miles de personas por año. La distancia vertical es crecimiento natural.</text>
+<polygon points="112.0,284.9 147.9,280.3 183.7,275.6 219.6,271.0 255.4,266.2 291.3,261.5 327.1,256.6 363.0,251.7 398.8,246.8 434.7,241.8 470.5,236.8 506.4,231.7 542.2,226.5 578.1,221.3 613.9,216.1 649.8,210.7 685.6,205.4 721.5,199.9 757.3,194.4 793.2,188.9 829.0,183.3 864.9,177.6 900.7,171.8 936.6,166.0 972.4,160.2 1008.3,154.3 1044.1,148.3 1080.0,142.2 1080.0,469.4 1044.1,472.0 1008.3,474.5 972.4,477.0 936.6,479.5 900.7,482.0 864.9,484.4 829.0,486.8 793.2,489.1 757.3,491.5 721.5,493.8 685.6,496.1 649.8,498.4 613.9,500.6 578.1,502.9 542.2,505.1 506.4,507.2 470.5,509.4 434.7,511.5 398.8,513.6 363.0,515.7 327.1,517.8 291.3,519.8 255.4,521.8 219.6,523.8 183.7,525.8 147.9,527.8 112.0,529.7" fill="#548235" opacity="0.10" />
+<polyline points="112.0,284.9 147.9,280.3 183.7,275.6 219.6,271.0 255.4,266.2 291.3,261.5 327.1,256.6 363.0,251.7 398.8,246.8 434.7,241.8 470.5,236.8 506.4,231.7 542.2,226.5 578.1,221.3 613.9,216.1 649.8,210.7 685.6,205.4 721.5,199.9 757.3,194.4 793.2,188.9 829.0,183.3 864.9,177.6 900.7,171.8 936.6,166.0 972.4,160.2 1008.3,154.3 1044.1,148.3 1080.0,142.2" fill="none" stroke="#2f5597" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="112.0" cy="284.9" r="4.5" fill="#ffffff" stroke="#2f5597" stroke-width="2.5" />
+<circle cx="183.7" cy="275.6" r="4.5" fill="#ffffff" stroke="#2f5597" stroke-width="2.5" />
+<circle cx="363.0" cy="251.7" r="4.5" fill="#ffffff" stroke="#2f5597" stroke-width="2.5" />
+<circle cx="542.2" cy="226.5" r="4.5" fill="#ffffff" stroke="#2f5597" stroke-width="2.5" />
+<circle cx="721.5" cy="199.9" r="4.5" fill="#ffffff" stroke="#2f5597" stroke-width="2.5" />
+<circle cx="900.7" cy="171.8" r="4.5" fill="#ffffff" stroke="#2f5597" stroke-width="2.5" />
+<circle cx="1080.0" cy="142.2" r="4.5" fill="#ffffff" stroke="#2f5597" stroke-width="2.5" />
+<circle cx="1080.0" cy="142.2" r="6" fill="#2f5597" />
+<rect x="859.0" y="113.2" width="210" height="26" rx="7" fill="#ffffff" stroke="#2f5597" stroke-width="1" opacity="0.96" />
+<text x="865.0" y="131.2" class="direct" fill="#2f5597">Nacimientos: 1146,9 mil</text>
+<polyline points="112.0,529.7 147.9,527.8 183.7,525.8 219.6,523.8 255.4,521.8 291.3,519.8 327.1,517.8 363.0,515.7 398.8,513.6 434.7,511.5 470.5,509.4 506.4,507.2 542.2,505.1 578.1,502.9 613.9,500.6 649.8,498.4 685.6,496.1 721.5,493.8 757.3,491.5 793.2,489.1 829.0,486.8 864.9,484.4 900.7,482.0 936.6,479.5 972.4,477.0 1008.3,474.5 1044.1,472.0 1080.0,469.4" fill="none" stroke="#c00000" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="112.0" cy="529.7" r="4.5" fill="#ffffff" stroke="#c00000" stroke-width="2.5" />
+<circle cx="183.7" cy="525.8" r="4.5" fill="#ffffff" stroke="#c00000" stroke-width="2.5" />
+<circle cx="363.0" cy="515.7" r="4.5" fill="#ffffff" stroke="#c00000" stroke-width="2.5" />
+<circle cx="542.2" cy="505.1" r="4.5" fill="#ffffff" stroke="#c00000" stroke-width="2.5" />
+<circle cx="721.5" cy="493.8" r="4.5" fill="#ffffff" stroke="#c00000" stroke-width="2.5" />
+<circle cx="900.7" cy="482.0" r="4.5" fill="#ffffff" stroke="#c00000" stroke-width="2.5" />
+<circle cx="1080.0" cy="469.4" r="4.5" fill="#ffffff" stroke="#c00000" stroke-width="2.5" />
+<circle cx="1080.0" cy="469.4" r="6" fill="#c00000" />
+<rect x="859.0" y="462.4" width="210" height="26" rx="7" fill="#ffffff" stroke="#c00000" stroke-width="1" opacity="0.96" />
+<text x="865.0" y="480.4" class="direct" fill="#c00000">Defunciones: 484,5 mil</text>
+</svg>

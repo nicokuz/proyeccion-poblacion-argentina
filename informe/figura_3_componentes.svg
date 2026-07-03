@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-label="Cambio anual de población">
+<rect width="100%" height="100%" fill="#ffffff" />
+<style><![CDATA[text { font-family: Arial, Helvetica, sans-serif; } .title { font-size: 30px; font-weight: 700; fill: #222222; } .subtitle { font-size: 18px; fill: #5f6368; } .axis { font-size: 15px; fill: #5f6368; } .note { font-size: 15px; fill: #5f6368; } .direct { font-size: 17px; font-weight: 700; }]]></style>
+<text x="86" y="48" class="title">Cambio anual de población</text>
+<text x="86" y="78" class="subtitle">Descomposición en crecimiento natural y migración neta</text>
+<line x1="112" y1="610.0" x2="1080" y2="610.0" stroke="#e6e8eb" stroke-width="1" />
+<text x="98" y="615.0" text-anchor="end" class="axis">0</text>
+<line x1="112" y1="486.5" x2="1080" y2="486.5" stroke="#e6e8eb" stroke-width="1" />
+<text x="98" y="491.5" text-anchor="end" class="axis">200</text>
+<line x1="112" y1="363.0" x2="1080" y2="363.0" stroke="#e6e8eb" stroke-width="1" />
+<text x="98" y="368.0" text-anchor="end" class="axis">400</text>
+<line x1="112" y1="239.5" x2="1080" y2="239.5" stroke="#e6e8eb" stroke-width="1" />
+<text x="98" y="244.5" text-anchor="end" class="axis">600</text>
+<line x1="112" y1="116.0" x2="1080" y2="116.0" stroke="#e6e8eb" stroke-width="1" />
+<text x="98" y="121.0" text-anchor="end" class="axis">800</text>
+<line x1="112" y1="610" x2="1080" y2="610" stroke="#b8c2cc" stroke-width="1.5" />
+<line x1="112" y1="116" x2="112" y2="610" stroke="#b8c2cc" stroke-width="1.5" />
+<line x1="112.0" y1="610" x2="112.0" y2="616" stroke="#b8c2cc" stroke-width="1" />
+<text x="112.0" y="638" text-anchor="middle" class="axis">2023</text>
+<line x1="183.7" y1="610" x2="183.7" y2="616" stroke="#b8c2cc" stroke-width="1" />
+<text x="183.7" y="638" text-anchor="middle" class="axis">2025</text>
+<line x1="363.0" y1="610" x2="363.0" y2="616" stroke="#b8c2cc" stroke-width="1" />
+<text x="363.0" y="638" text-anchor="middle" class="axis">2030</text>
+<line x1="542.2" y1="610" x2="542.2" y2="616" stroke="#b8c2cc" stroke-width="1" />
+<text x="542.2" y="638" text-anchor="middle" class="axis">2035</text>
+<line x1="721.5" y1="610" x2="721.5" y2="616" stroke="#b8c2cc" stroke-width="1" />
+<text x="721.5" y="638" text-anchor="middle" class="axis">2040</text>
+<line x1="900.7" y1="610" x2="900.7" y2="616" stroke="#b8c2cc" stroke-width="1" />
+<text x="900.7" y="638" text-anchor="middle" class="axis">2045</text>
+<line x1="1080.0" y1="610" x2="1080.0" y2="616" stroke="#b8c2cc" stroke-width="1" />
+<text x="1080.0" y="638" text-anchor="middle" class="axis">2050</text>
+<text x="596.0" y="690" text-anchor="middle" class="axis">Año</text>
+<text x="28" y="363.0" text-anchor="middle" class="axis" transform="rotate(-90 28 363.0)">Miles de personas por año</text>
+<text x="112" y="724" class="note">Barras: componentes del cambio anual. Línea: cambio total anual.</text>
+<line x1="112" y1="610.0" x2="1080" y2="610.0" stroke="#b8c2cc" stroke-width="1.5" />
+<rect x="102.7" y="303.9" width="18.7" height="306.1" fill="#548235" opacity="0.78" />
+<rect x="138.5" y="300.6" width="18.7" height="309.4" fill="#548235" opacity="0.78" />
+<rect x="174.4" y="297.3" width="18.7" height="312.7" fill="#548235" opacity="0.78" />
+<rect x="210.2" y="293.9" width="18.7" height="316.1" fill="#548235" opacity="0.78" />
+<rect x="246.1" y="290.5" width="18.7" height="319.5" fill="#548235" opacity="0.78" />
+<rect x="281.9" y="287.1" width="18.7" height="322.9" fill="#548235" opacity="0.78" />
+<rect x="317.8" y="283.6" width="18.7" height="326.4" fill="#548235" opacity="0.78" />
+<rect x="353.6" y="280.0" width="18.7" height="330.0" fill="#548235" opacity="0.78" />
+<rect x="389.5" y="276.5" width="18.7" height="333.5" fill="#548235" opacity="0.78" />
+<rect x="425.3" y="272.9" width="18.7" height="337.1" fill="#548235" opacity="0.78" />
+<rect x="461.2" y="269.2" width="18.7" height="340.8" fill="#548235" opacity="0.78" />
+<rect x="497.0" y="265.6" width="18.7" height="344.4" fill="#548235" opacity="0.78" />
+<rect x="532.9" y="261.8" width="18.7" height="348.2" fill="#548235" opacity="0.78" />
+<rect x="568.7" y="258.1" width="18.7" height="351.9" fill="#548235" opacity="0.78" />
+<rect x="604.6" y="254.3" width="18.7" height="355.7" fill="#548235" opacity="0.78" />
+<rect x="640.4" y="250.4" width="18.7" height="359.6" fill="#548235" opacity="0.78" />
+<rect x="676.3" y="246.6" width="18.7" height="363.4" fill="#548235" opacity="0.78" />
+<rect x="712.1" y="242.6" width="18.7" height="367.4" fill="#548235" opacity="0.78" />
+<rect x="748.0" y="238.7" width="18.7" height="371.3" fill="#548235" opacity="0.78" />
+<rect x="783.9" y="234.6" width="18.7" height="375.4" fill="#548235" opacity="0.78" />
+<rect x="819.7" y="230.6" width="18.7" height="379.4" fill="#548235" opacity="0.78" />
+<rect x="855.6" y="226.5" width="18.7" height="383.5" fill="#548235" opacity="0.78" />
+<rect x="891.4" y="222.4" width="18.7" height="387.6" fill="#548235" opacity="0.78" />
+<rect x="927.3" y="218.2" width="18.7" height="391.8" fill="#548235" opacity="0.78" />
+<rect x="963.1" y="213.9" width="18.7" height="396.1" fill="#548235" opacity="0.78" />
+<rect x="999.0" y="209.7" width="18.7" height="400.3" fill="#548235" opacity="0.78" />
+<rect x="1034.8" y="205.3" width="18.7" height="404.7" fill="#548235" opacity="0.78" />
+<rect x="1070.7" y="201.0" width="18.7" height="409.0" fill="#548235" opacity="0.78" />
+<polyline points="112.0,303.9 147.9,300.6 183.7,297.3 219.6,293.9 255.4,290.5 291.3,287.1 327.1,283.6 363.0,280.0 398.8,276.5 434.7,272.9 470.5,269.2 506.4,265.6 542.2,261.8 578.1,258.1 613.9,254.3 649.8,250.4 685.6,246.6 721.5,242.6 757.3,238.7 793.2,234.6 829.0,230.6 864.9,226.5 900.7,222.4 936.6,218.2 972.4,213.9 1008.3,209.7 1044.1,205.3 1080.0,201.0" fill="none" stroke="#2f5597" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="112.0" cy="303.9" r="4.5" fill="#ffffff" stroke="#2f5597" stroke-width="2.5" />
+<circle cx="183.7" cy="297.3" r="4.5" fill="#ffffff" stroke="#2f5597" stroke-width="2.5" />
+<circle cx="363.0" cy="280.0" r="4.5" fill="#ffffff" stroke="#2f5597" stroke-width="2.5" />
+<circle cx="542.2" cy="261.8" r="4.5" fill="#ffffff" stroke="#2f5597" stroke-width="2.5" />
+<circle cx="721.5" cy="242.6" r="4.5" fill="#ffffff" stroke="#2f5597" stroke-width="2.5" />
+<circle cx="900.7" cy="222.4" r="4.5" fill="#ffffff" stroke="#2f5597" stroke-width="2.5" />
+<circle cx="1080.0" cy="201.0" r="4.5" fill="#ffffff" stroke="#2f5597" stroke-width="2.5" />
+<rect x="856.0" y="168.0" width="220" height="26" rx="7" fill="#ffffff" stroke="#2f5597" stroke-width="1" opacity="0.96" />
+<text x="866.0" y="186.0" class="direct" fill="#2f5597">Cambio total: 662,4 mil</text>
+<rect x="112" y="650" width="20" height="13" fill="#548235" opacity="0.78" /><text x="142" y="663" font-size="18" fill="#222222">Crecimiento natural</text>
+<rect x="377" y="650" width="20" height="13" fill="#666666" opacity="0.78" /><text x="407" y="663" font-size="18" fill="#222222">Migración neta</text>
+<line x1="597" y1="656" x2="642" y2="656" stroke="#2f5597" stroke-width="4" /><text x="652" y="663" font-size="18" fill="#222222">Cambio total</text>
+</svg>

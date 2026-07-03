@@ -1,0 +1,38 @@
+{
+  "fecha_ejecucion": "2026-07-03",
+  "descripcion": "Proyeccion agregada de poblacion por crecimiento natural y migracion neta parametrica.",
+  "advertencia_metodologica": "No es una proyeccion cohort-component por edad y sexo; usa tasas brutas constantes.",
+  "parametros": {
+    "anio_base": 2022,
+    "anio_hasta": 2050,
+    "poblacion_base": 45892285,
+    "tasa_natalidad_2010_por_mil": 18.7,
+    "tasa_mortalidad_2010_por_mil": 7.9,
+    "migracion_neta_anual": 0
+  },
+  "fuentes": {
+    "poblacion_base": "INDEC, Censo Nacional de Poblacion, Hogares y Viviendas 2022, resultados definitivos, total pais: 45.892.285.",
+    "tasa_natalidad": "Ministerio de Salud, DEIS, Tasa de Natalidad 2000-2024; Argentina 2010: 18,7 por mil.",
+    "tasa_mortalidad": "Ministerio de Salud, DEIS, Estadisticas Vitales - Informacion Basica 2010; tasa bruta de mortalidad Argentina 2010: 7,9 por mil.",
+    "natalidad_csv": "https://datos.salud.gob.ar/dataset/314e08d7-70a1-4704-aa2f-e86ce03b359d/resource/0f68d5c6-e667-40ca-90fd-4784336e092e/download/tasa-natalidad-deis-2000-2024.csv",
+    "defunciones_csv": "https://datos.salud.gob.ar/dataset/76ce7d19-921d-4d17-bb20-73c1fe55f07e/resource/a4d3c1c7-63c3-4ad6-91e7-ffef6198c8c0/download/serie-historica-ocurrida-argentina-jurisdiccion-1914-2023.csv"
+  },
+  "formulas": {
+    "nacimientos_t": "poblacion_inicial_t * tasa_natalidad_por_mil / 1000",
+    "defunciones_t": "poblacion_inicial_t * tasa_mortalidad_por_mil / 1000",
+    "crecimiento_natural_t": "nacimientos_t - defunciones_t",
+    "poblacion_final_t": "poblacion_inicial_t + crecimiento_natural_t + migracion_neta_t"
+  },
+  "politica_redondeo": "El calculo iterativo usa valores no redondeados; las salidas CSV y Markdown redondean cantidades de personas al entero mas cercano.",
+  "resultado_final": {
+    "anio": 2050,
+    "poblacion_inicial": 61333956.334174044,
+    "tasa_natalidad_por_mil": 18.7,
+    "nacimientos": 1146944.9834490544,
+    "tasa_mortalidad_por_mil": 7.9,
+    "defunciones": 484538.255039975,
+    "crecimiento_natural": 662406.7284090794,
+    "migracion_neta": 0.0,
+    "poblacion_final": 61996363.062583126
+  }
+}
